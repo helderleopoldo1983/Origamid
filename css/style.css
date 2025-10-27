@@ -32,6 +32,7 @@
 /*contato*/
 @import "./contato/contato.css";
 @import "./contato/lojas.css";
+@import "./contato/orcamento.css";
 
 /*termos*/
 @import "./termos/termos.css";

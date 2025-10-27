@@ -22,17 +22,19 @@
 .lojas-conteudo {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    padding: 32px 0 12px 12px;
+    padding: 32px 0 12px 40px;
+
 }
 
 .lojas-dados {
     margin-left: 8px;
-    padding: 8px;
+    margin-bottom: 20px;
     border-left: 1px solid var(--cor-3);
 }
 
 .lojas-dados p {
-    margin-bottom: 4px;
+    padding-left: 8px;
+    padding-bottom: 4px;
 }
 
 .lojas-conteudo h3 {
@@ -41,29 +43,36 @@
 }
 
 .lojas-tempo {
-    grid-column: 1;
-    grid-row: 3;
     display: flex;
+    margin-bottom: 32px;
+    padding-left: 40px;
     align-items: center;
     gap: 8px;
 }
 
 .lojas-contato {
-    grid-column: 2;
-    grid-row: 3;
-    align-content: end;
-    margin-bottom: 16px;
+    padding-left: 8px;
+    margin-left: 8px;
+    border-left: 1px solid var(--cor-3);
 }
 
 .lojas-contato a {
     display: block;
     max-width: max-content;
-    margin-bottom: 12px;
+    margin-bottom: 8px;
+}
+
+.lojas-contato a:hover {
+    font-size: 0.9rem;
 }
 
 @media(max-width:800px) {
     .lojas {
         grid-template-columns: 1fr;
+    }
+
+    .lojas h2 {
+        margin-bottom: 24px;
     }
 }
 
